@@ -1,1 +1,1 @@
-# BridgeLabz_miniproject
+# miniproject_bridgelab
